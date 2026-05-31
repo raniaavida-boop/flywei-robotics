@@ -1,0 +1,435 @@
+{
+  "company": "FlyWei Robotics",
+  "source": "https://flywei.co.uk/controllers/",
+  "count": 7,
+  "controllers": [
+    {
+      "model": "SRC-880",
+      "name": "Entry-Level Robot Controller",
+      "slug": "SRC-880",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-880/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Entry-Level Robot Controller",
+          "Weight": "0.75 kg",
+          "L × W × H": "171 × 118.5 × 38 mm"
+        },
+        "Digital input & output": {
+          "Power DO": "2-Way (24 V / 1 A)",
+          "DO": "8-Way",
+          "DI": "10-Way"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "4-Way",
+          "Battery communication": "1-Way (RS485-0)"
+        },
+        "Network interface": {
+          "Ethernet": "2-Way Gbps + 1-Way 100 Mbps",
+          "Wi-Fi": "Dual-band 2.4G / 5G · 802.11ac 2T2X"
+        },
+        "Other interfaces": {
+          "USB 2.0": "2-Way",
+          "Audio in / out": "1-Way output"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "1-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "1-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±5 mm, ±1°",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced recognition": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "−30 °C to 55 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V",
+          "Power consumption": "<12 W (excl. DO output)",
+          "IP rating": "IP20"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1) · CE-LVD"
+        }
+      }
+    },
+    {
+      "model": "SRC-F10",
+      "name": "Controller for Pallet-Handling Robot",
+      "slug": "SRC-F10",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-F10/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Controller for Pallet-Handling Robot",
+          "Weight": "0.75 kg (1.65 lb)",
+          "L × W × H": "171 × 118.5 × 38 mm"
+        },
+        "Digital input & output": {
+          "Power DO": "2-Way (24 V / 1 A)",
+          "DO": "8-Way",
+          "DI": "10-Way"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "4-Way",
+          "Battery communication": "1-Way (RS485-0)"
+        },
+        "Network interface": {
+          "Ethernet": "2-Way Gbps + 1-Way 100 Mbps",
+          "Wi-Fi": "Wi-Fi 6 · Dual-band 2.4G / 5G · 802.11ax 2T2R"
+        },
+        "Other interfaces": {
+          "USB 3.0": "2-Way",
+          "Audio in / out": "1-Way output"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "1-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "1-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±5 mm, ±1°",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced recognition": "○",
+          "CODESYS": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "−30 °C to 55 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V",
+          "Power consumption": "<12 W (excl. DO output)",
+          "IP rating": "IP20"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1) · CE-LVD",
+          "ETL": "UL/CSA 61010-1:2012+R1:2018 · UL/CSA 61010-2-201:2018"
+        }
+      }
+    },
+    {
+      "model": "SRC-R10",
+      "name": "Controller for Dual-Steering-Wheel Robot",
+      "slug": "SRC-R10",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-R10/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Controller for Dual-Steering-Wheel Robot",
+          "Weight": "0.75 kg (1.65 lb)",
+          "L × W × H": "171 × 118.5 × 38 mm"
+        },
+        "Digital input & output": {
+          "Power DO": "2-Way (24 V / 1 A)",
+          "DO": "8-Way",
+          "DI": "10-Way"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "4-Way",
+          "Battery communication": "1-Way (RS485-0)"
+        },
+        "Network interface": {
+          "Ethernet": "2-Way Gbps + 1-Way 100 Mbps",
+          "Wi-Fi": "Wi-Fi 6 · Dual-band 2.4G / 5G · 802.11ax 2T2R"
+        },
+        "Other interfaces": {
+          "USB 3.0": "2-Way",
+          "Audio in / out": "1-Way output"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "1-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "1-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±5 mm, ±1°",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced motion model": "● (dual-steering-wheel only)",
+          "Advanced recognition": "○",
+          "CODESYS": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "−30 °C to 55 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V",
+          "Power consumption": "<12 W (excl. DO output)",
+          "IP rating": "IP20"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1) · CE-LVD",
+          "ETL": "UL/CSA 61010-1:2012+R1:2018 · UL/CSA 61010-2-201:2018"
+        }
+      }
+    },
+    {
+      "model": "SRC-2000-I(S)",
+      "name": "General-Purpose Robot Controller",
+      "slug": "SRC-2000-IS",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-2000-IS/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "General-Purpose Robot Controller",
+          "Weight": "1.41 kg",
+          "L × W × H": "225 × 128 × 84 mm"
+        },
+        "Digital input & output": {
+          "Power DO": "8-Way (single-load 24 V / 2 A; total ≤5 A)",
+          "DO": "2-Way (400 mA)",
+          "DI": "11-Way (NPN)"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "3-Way",
+          "Battery communication": "1-Way (RS485 / RS232 optional)"
+        },
+        "Network interface": {
+          "Ethernet": "6+1-Way Gbps (1 for extended Wi-Fi client)",
+          "Wi-Fi": "Dual-band 2.4G / 5G · 802.11ac 1T1X"
+        },
+        "Other interfaces": {
+          "USB 3.0": "4-Way",
+          "Audio in / out": "1-Way / 1-Way"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "2-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "2-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±5 mm, ±1°",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced motion model": "○",
+          "Advanced recognition": "○",
+          "Advanced location": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "0 °C to 50 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V",
+          "Power consumption": "48 W (excl. DO output)",
+          "IP rating": "IP42"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1)"
+        }
+      }
+    },
+    {
+      "model": "SRC-2000-F(S)",
+      "name": "Specified Controller for Autonomous Forklift",
+      "slug": "SRC-2000-FS",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-2000-FS/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Specified Controller for Autonomous Forklift",
+          "Weight": "1.73 kg",
+          "L × W × H": "225.2 × 128 × 83.8 mm"
+        },
+        "Digital input & output": {
+          "Power DO": "8-Way (single-load 24 V / 2 A; total ≤5 A)",
+          "DO": "2-Way (400 mA)",
+          "DI": "11-Way (NPN)"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "3-Way",
+          "Battery communication": "1-Way (RS485)"
+        },
+        "Network interface": {
+          "Ethernet": "6+1-Way Gbps (1 for extended Wi-Fi client)",
+          "Wi-Fi": "Dual-band 2.4G / 5G · 802.11ac 1T1X"
+        },
+        "Other interfaces": {
+          "USB 3.0": "4-Way",
+          "Audio in / out": "1-Way / 1-Way"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "2-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "2-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±2 mm, ±1° (reflector)",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced motion model": "–",
+          "Advanced recognition": "○",
+          "Advanced location": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "0 °C to 50 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V",
+          "Power consumption": "48 W (excl. DO output)",
+          "IP rating": "IP42"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1)"
+        }
+      }
+    },
+    {
+      "model": "SRC-3000FS",
+      "name": "Safety Robot Controller (world's first)",
+      "slug": "SRC-3000FS",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-3000FS/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Safety Robot Controller (world's first)",
+          "Weight": "1.5 kg",
+          "L × W × H": "218 × 140 × 64.8 mm"
+        },
+        "Functional safety": {
+          "Safety integrity level": "IEC 61508 SIL 2 / IEC 62601 SIL 2",
+          "Safety performance level": "ISO 13849-1 Cat.3 PLd"
+        },
+        "Digital input & output": {
+          "Power DO": "4-Way (single-load 24 V / 1 A; total ≤4 A)",
+          "DO": "12-Way (400 mA)",
+          "DI": "24-Way (16 PNP + 8 NPN/PNP optional; 7 OSSD-capable)"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "3-Way",
+          "Battery communication": "1-Way (CAN / RS485 optional)",
+          "Sin / Cos encoder": "2-Way"
+        },
+        "Network interface": {
+          "Ethernet": "5-Way Gbps (TSN)",
+          "Wi-Fi": "Dual-band 2.4G / 5G · 802.11ac 2T2X"
+        },
+        "Other interfaces": {
+          "USB 2.0": "1-Way",
+          "USB 3.0": "2-Way",
+          "Audio in / out": "1-Way / 1-Way"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "1-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "2-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±5 mm, ±1°",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced motion model": "○",
+          "Advanced recognition": "○",
+          "Advanced location": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "−30 °C to 55 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V / 50 V",
+          "Power consumption": "18 W (excl. DO output)",
+          "IP rating": "IP52 (IP65 with custom shell)"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1) · CE-RED",
+          "ETL": "UL 61010-1 · UL 61010-2-201 · CSA C22.2 #61010-1-12 · #61010-2-201",
+          "FCC": "47 CFR Part 15 (2020) · ANSI C63.4 (2014)"
+        }
+      }
+    },
+    {
+      "model": "SRC-3000FS (Forklift)",
+      "name": "Safety Controller for Autonomous Forklift",
+      "slug": "SRC-3000FS-Forklift",
+      "category": "AMR / AGV / autonomous-forklift robot controller",
+      "url": "https://flywei.co.uk/controllers/SRC-3000FS-Forklift/",
+      "brand": "FlyWei Robotics",
+      "specifications": {
+        "Basic parameters": {
+          "Product name": "Safety Controller for Autonomous Forklift",
+          "Weight": "1.8 kg",
+          "L × W × H": "225 × 136 × 65.6 mm"
+        },
+        "Functional safety": {
+          "Safety integrity level": "IEC 61508 SIL 2 / IEC 62601 SIL 2",
+          "Safety performance level": "ISO 13849-1 Cat.3 PLd"
+        },
+        "Digital input & output": {
+          "Power DO": "4-Way (single-load 24 V / 1 A; total ≤4 A)",
+          "DO": "12-Way (400 mA)",
+          "DI": "24-Way (16 PNP + 8 NPN/PNP optional)"
+        },
+        "Bus interface": {
+          "CAN": "2-Way",
+          "RS485": "3-Way",
+          "Battery communication": "1-Way (CAN / RS485 optional)",
+          "Sin / Cos encoder": "2-Way"
+        },
+        "Network interface": {
+          "Ethernet": "5-Way Gbps (TSN)",
+          "Wi-Fi": "Dual-band 2.4G / 5G · 802.11ac 2T2X"
+        },
+        "Other interfaces": {
+          "USB 2.0": "1-Way",
+          "USB 3.0": "2-Way",
+          "Audio in / out": "1-Way / 1-Way"
+        },
+        "Robot-specific functions": {
+          "One-button power ON / OFF": "1-Way",
+          "Battery switch": "1-Way",
+          "Emergency-stop input": "1-Way",
+          "Emergency-stop output": "2-Way"
+        },
+        "Performance parameters": {
+          "Positioning accuracy": "±2 mm, ±1° (reflector)",
+          "Driving speed": "≤2 m/s",
+          "Map area (single frame)": "≤400,000 m²"
+        },
+        "Function configuration": {
+          "Basic functions": "●",
+          "Advanced motion model": "–",
+          "Advanced recognition": "○",
+          "Advanced location": "○"
+        },
+        "Working environment": {
+          "Ambient temp & humidity": "−30 °C to 55 °C · RH 10–90%, non-condensing",
+          "Working voltage": "24 V / 50 V",
+          "Power consumption": "18 W (excl. DO output)",
+          "IP rating": "IP52 (IP65 with custom shell)"
+        },
+        "Certification": {
+          "CE": "EN 61010-1:2010 · CE-EMC (IEC 61326-1) · CE-RED",
+          "ETL": "UL 61010-1 · UL 61010-2-201 · CSA C22.2 #61010-1-12 · #61010-2-201",
+          "FCC": "47 CFR Part 15 (2020) · ANSI C63.4 (2014)"
+        }
+      }
+    }
+  ]
+}

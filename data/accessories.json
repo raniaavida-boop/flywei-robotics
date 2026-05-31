@@ -1,0 +1,1858 @@
+{
+  "company": "FlyWei Robotics",
+  "source": "https://flywei.co.uk/accessories/",
+  "count": 21,
+  "accessories": [
+    {
+      "model": "H1E0-02C",
+      "name": "2D Navigation Lidar",
+      "slug": "H1E0-02C",
+      "category": "Laser / Camera",
+      "brand": "SEER Robotics",
+      "description": "2D LiDAR sensor — scanning up to 40 m over Ethernet for SLAM navigation.",
+      "url": "https://flywei.co.uk/accessories/H1E0-02C/",
+      "specifications": [
+        [
+          "L x W x H",
+          "60 x 60 x 86 mm"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Laser safety level",
+          "Class I"
+        ],
+        [
+          "Laser channels",
+          "1"
+        ],
+        [
+          "Scanning angle",
+          "270°(-45° to 225°)"
+        ],
+        [
+          "Scanning frequency",
+          "30 Hz"
+        ],
+        [
+          "Angular resolution",
+          "0.1°"
+        ],
+        [
+          "Beam divergence",
+          "≤0.5°"
+        ],
+        [
+          "Measurement range",
+          "0.1 m to 40 m"
+        ],
+        [
+          "Absolute accuracy",
+          "±3 cm"
+        ],
+        [
+          "Repeat accuracy",
+          "±3 cm"
+        ],
+        [
+          "Power consumption",
+          "≤8 W"
+        ],
+        [
+          "Weight",
+          "About 280 g"
+        ],
+        [
+          "IP rating",
+          "IP65"
+        ],
+        [
+          "Ambient light",
+          "≥80 kLux"
+        ],
+        [
+          "Working temperature",
+          "-10°C to 50°C"
+        ],
+        [
+          "Storage temperature",
+          "-30°C to 70°C"
+        ]
+      ]
+    },
+    {
+      "model": "C214",
+      "name": "2D Obstacle Avoidance Lidar",
+      "slug": "C214",
+      "category": "Laser / Camera",
+      "brand": "SEER Robotics",
+      "description": "2D LiDAR sensor — 270° obstacle avoidance, 0.05–25 m range, IP65.",
+      "url": "https://flywei.co.uk/accessories/C214/",
+      "specifications": [
+        [
+          "L x W x H",
+          "50 x 50 x 77 mm"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Laser safety level",
+          "Class I"
+        ],
+        [
+          "Laser channels",
+          "1"
+        ],
+        [
+          "Scanning angle",
+          "270°"
+        ],
+        [
+          "Scanning frequency",
+          "15 Hz"
+        ],
+        [
+          "Angular resolution",
+          "0.33°"
+        ],
+        [
+          "Beam divergence",
+          "≤1°"
+        ],
+        [
+          "Measurement range",
+          "0.05 m to 25 m"
+        ],
+        [
+          "Absolute accuracy",
+          "±3 cm"
+        ],
+        [
+          "Repeat accuracy",
+          "±3 cm"
+        ],
+        [
+          "Power consumption",
+          "≤3 W"
+        ],
+        [
+          "Weight",
+          "About 130 g"
+        ],
+        [
+          "IP rating",
+          "IP65"
+        ],
+        [
+          "Ambient light",
+          "≤40 kLux"
+        ],
+        [
+          "Working temperature",
+          "-10°C to 50°C"
+        ],
+        [
+          "Storage temperature",
+          "-30°C to 70°C"
+        ]
+      ]
+    },
+    {
+      "model": "OMD30M-R2000-B23",
+      "name": "PEPPERL+FUCHS",
+      "slug": "OMD30M-R2000-B23",
+      "category": "Laser / Camera",
+      "brand": "PEPPERL+FUCHS",
+      "description": "2D LiDAR sensor — measuring range up to 30 m, Ethernet.",
+      "url": "https://flywei.co.uk/accessories/OMD30M-R2000-B23/",
+      "specifications": [
+        [
+          "Type",
+          "R2000 UHD 2-D LiDAR sensor (360° scanning)"
+        ],
+        [
+          "Measuring method",
+          "Pulse Ranging Technology (PRT)"
+        ],
+        [
+          "Scanning angle",
+          "360°"
+        ],
+        [
+          "Angle resolution",
+          "0.014°"
+        ],
+        [
+          "Scan rate",
+          "10 … 50 Hz"
+        ],
+        [
+          "Measuring range",
+          "0.1–10 m (black 10%); 0.1–30 m (white 90%); 0.1–200 m (reflector)"
+        ],
+        [
+          "Min. reflectivity",
+          "2.5%"
+        ],
+        [
+          "Light source",
+          "Laser diode, modulated infrared light"
+        ],
+        [
+          "Laser class",
+          "1 (eye-safe), EN 60825-1:2014"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Resolution",
+          "1 mm"
+        ],
+        [
+          "Measuring speed",
+          "250,000 measurements per second"
+        ],
+        [
+          "Measured value noise",
+          "typ. ±10 mm (1σ; 0.1–8 m); typ. ±12 mm (1σ; 8–30 m)"
+        ],
+        [
+          "Absolute accuracy",
+          "typ. ±25 mm"
+        ],
+        [
+          "Repeat accuracy",
+          "< 12 mm"
+        ],
+        [
+          "Interface",
+          "Fast Ethernet; 2 switching outputs; HTTP, TCP/IP, UDP/IP"
+        ],
+        [
+          "Input / output",
+          "2 I/O, independently configurable, short-circuit / reverse-polarity protected; 100 mA per output"
+        ],
+        [
+          "Operating voltage (UB)",
+          "10 … 30 V DC"
+        ],
+        [
+          "No-load supply current",
+          "≤ 400 mA / 24 V DC"
+        ],
+        [
+          "Power consumption",
+          "< 10 W"
+        ],
+        [
+          "Degree of protection",
+          "IP65"
+        ],
+        [
+          "Housing material",
+          "ABS + PC + aluminium (optical face PMMA)"
+        ],
+        [
+          "Dimensions (H × W × L)",
+          "116.5 mm × 106 mm × 106 mm"
+        ],
+        [
+          "Mass",
+          "approx. 0.8 kg"
+        ],
+        [
+          "Ambient temperature",
+          "–10 … 50 °C"
+        ],
+        [
+          "Storage temperature",
+          "–20 … 70 °C"
+        ],
+        [
+          "Connection",
+          "4-pin M12×1 (supply); 8-pin M12×1 A-coded (MultiPort); 4-pin M12×1 D-coded (LAN)"
+        ]
+      ]
+    },
+    {
+      "model": "OMD25M-R2000",
+      "name": "PEPPERL+FUCHS",
+      "slug": "OMD25M-R2000",
+      "category": "Laser / Camera",
+      "brand": "PEPPERL+FUCHS",
+      "description": "2D LiDAR sensor — measuring range up to 25 m, Ethernet.",
+      "url": "https://flywei.co.uk/accessories/OMD25M-R2000/",
+      "specifications": [
+        [
+          "Type",
+          "R2000 SD 2-D LiDAR sensor (360° scanning)"
+        ],
+        [
+          "Measuring method",
+          "Pulse Ranging Technology (PRT)"
+        ],
+        [
+          "Scanning angle",
+          "360°"
+        ],
+        [
+          "Angle resolution",
+          "0.05°"
+        ],
+        [
+          "Scan rate",
+          "10 … 30 Hz"
+        ],
+        [
+          "Measuring range",
+          "0.1–10 m (black 10%); 0.1–25 m (white 90%); 0.1–25 m (reflector)"
+        ],
+        [
+          "Min. reflectivity",
+          "2.5%"
+        ],
+        [
+          "Light source",
+          "Laser diode, modulated infrared light"
+        ],
+        [
+          "Laser class",
+          "1 (eye-safe), EN 60825-1:2014"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Repetition rate",
+          "72 kHz"
+        ],
+        [
+          "Resolution",
+          "1 mm"
+        ],
+        [
+          "Measuring speed",
+          "72,000 measurements per second"
+        ],
+        [
+          "Measured value noise",
+          "typ. ±20 mm (1σ)"
+        ],
+        [
+          "Absolute accuracy",
+          "typ. ±40 mm"
+        ],
+        [
+          "Repeat accuracy",
+          "< 12 mm"
+        ],
+        [
+          "Interface",
+          "Fast Ethernet; 2 switching outputs; HTTP, TCP/IP, UDP/IP"
+        ],
+        [
+          "Input / output",
+          "2 outputs, independently configurable, short-circuit / reverse-polarity protected; 100 mA per output"
+        ],
+        [
+          "Operating voltage (UB)",
+          "10 … 30 V DC"
+        ],
+        [
+          "No-load supply current",
+          "≤ 400 mA / 24 V DC"
+        ],
+        [
+          "Power consumption",
+          "< 10 W"
+        ],
+        [
+          "Degree of protection",
+          "IP65"
+        ],
+        [
+          "Housing material",
+          "ABS + PC + aluminium (optical face PMMA)"
+        ],
+        [
+          "Dimensions (H × W × L)",
+          "116.5 mm × 106 mm × 106 mm"
+        ],
+        [
+          "Mass",
+          "approx. 0.8 kg"
+        ],
+        [
+          "Ambient temperature",
+          "–10 … 50 °C"
+        ],
+        [
+          "Storage temperature",
+          "–20 … 70 °C"
+        ],
+        [
+          "Connection",
+          "4-pin M12×1 (supply); 8-pin M12×1 A-coded (MultiPort); 4-pin M12×1 D-coded (LAN)"
+        ]
+      ]
+    },
+    {
+      "model": "nanoScan3 Core I/O",
+      "name": "SICK",
+      "slug": "nanoScan3",
+      "category": "Laser / Camera",
+      "brand": "SICK",
+      "description": "2D safety laser scanner.",
+      "url": "https://flywei.co.uk/accessories/nanoScan3/",
+      "specifications": [
+        [
+          "Product version",
+          "nanoScan3 Core I/O"
+        ],
+        [
+          "Type designation / part no.",
+          "NANS3-AAAZ30AN1 / 1100333"
+        ],
+        [
+          "Type (IEC 61496)",
+          "Type 3"
+        ],
+        [
+          "Safety integrity level (IEC 61508)",
+          "SIL 2"
+        ],
+        [
+          "Category (EN ISO 13849)",
+          "Category 3"
+        ],
+        [
+          "Performance level (EN ISO 13849)",
+          "PL d"
+        ],
+        [
+          "PFHd (mean prob. dangerous failure/hour)",
+          "8.0 × 10⁻⁸"
+        ],
+        [
+          "TM (mission time)",
+          "20 years"
+        ],
+        [
+          "Scanning angle (aperture angle)",
+          "275°"
+        ],
+        [
+          "Protective field range",
+          "3 m"
+        ],
+        [
+          "Warning field range",
+          "10 m"
+        ],
+        [
+          "Distance measuring range",
+          "40 m"
+        ],
+        [
+          "Angular resolution",
+          "0.17°"
+        ],
+        [
+          "Response time",
+          "70 ms"
+        ],
+        [
+          "Object resolution (configurable)",
+          "20 / 30 / 40 / 50 / 60 / 70 / 150 / 200 mm"
+        ],
+        [
+          "Protective field supplement",
+          "65 mm"
+        ],
+        [
+          "Number of fields",
+          "8"
+        ],
+        [
+          "Number of simultaneously monitored fields",
+          "≤ 4"
+        ],
+        [
+          "Number of monitoring cases",
+          "2"
+        ],
+        [
+          "Type of light / wavelength",
+          "Pulsed laser diode / 905 nm"
+        ],
+        [
+          "Laser class",
+          "Class 1 (IEC 60825-1)"
+        ],
+        [
+          "Enclosure rating",
+          "IP65 (IEC 60529)"
+        ],
+        [
+          "Ambient light immunity",
+          "≤ 40 klx (IEC 61496-3)"
+        ],
+        [
+          "Supply voltage Vs",
+          "24 V DC (16.8 … 30 V DC)"
+        ],
+        [
+          "Power consumption (typical)",
+          "3.9 W (without output load)"
+        ],
+        [
+          "Universal I/Os",
+          "3 (freely programmable)"
+        ],
+        [
+          "OSSD pairs",
+          "1"
+        ],
+        [
+          "Configuration / diagnostics interface",
+          "USB 2.0, micro USB"
+        ],
+        [
+          "Measured data output",
+          "Via Ethernet"
+        ],
+        [
+          "Dimensions (W × H × D)",
+          "106.6 mm × 80 mm × 117.5 mm (incl. system plug)"
+        ],
+        [
+          "Weight",
+          "0.67 kg"
+        ],
+        [
+          "Housing material",
+          "Aluminium"
+        ],
+        [
+          "Ambient operating temperature",
+          "–10 °C … +50 °C"
+        ],
+        [
+          "Storage temperature",
+          "–25 °C … +70 °C"
+        ]
+      ]
+    },
+    {
+      "model": "LR-1BS5H",
+      "name": "OLEI",
+      "slug": "LR-1BS5H",
+      "category": "Laser / Camera",
+      "brand": "OLEI",
+      "description": "2D 270° data-output LiDAR sensor.",
+      "url": "https://flywei.co.uk/accessories/LR-1BS5H/",
+      "specifications": [
+        [
+          "Type",
+          "2D 270° single-channel scanning LiDAR"
+        ],
+        [
+          "Laser channels",
+          "1"
+        ],
+        [
+          "Field of view (horizontal)",
+          "270°"
+        ],
+        [
+          "Angular resolution (horizontal)",
+          "0.225° (fixed)"
+        ],
+        [
+          "Scanning frequency",
+          "10 … 25 Hz"
+        ],
+        [
+          "Measurement range",
+          "0.2–2 m @2%; 0.2–8 m @10%; 0.2–25 m @80%; 0.2–25 m (reflector)"
+        ],
+        [
+          "Distance resolution",
+          "1 mm"
+        ],
+        [
+          "Accuracy (common targets)",
+          "absolute < ±20 mm; repeat ≤ 20 mm"
+        ],
+        [
+          "Accuracy (reflector)",
+          "absolute < ±40 mm"
+        ],
+        [
+          "Horizontal angle error",
+          "±0.5°"
+        ],
+        [
+          "Scanning rate (point cloud)",
+          "16K–40K pts/s (max 40K/s)"
+        ],
+        [
+          "Laser wavelength",
+          "905 ± 20 nm"
+        ],
+        [
+          "Laser safety level",
+          "Class 1 (IEC 60825-1:2014)"
+        ],
+        [
+          "Beam divergence",
+          "longitudinal 5.8 mrad; transversal 0.58 mrad"
+        ],
+        [
+          "Interface",
+          "100 Mbps Ethernet"
+        ],
+        [
+          "Operating voltage",
+          "12 … 30 V DC"
+        ],
+        [
+          "Power consumption (@25 °C)",
+          "5 W"
+        ],
+        [
+          "Degree of protection",
+          "IP66"
+        ],
+        [
+          "Operating temperature",
+          "–10 … +50 °C"
+        ],
+        [
+          "Storage temperature",
+          "–30 … +70 °C"
+        ],
+        [
+          "Dimensions",
+          "60 × 60 × 85 mm"
+        ],
+        [
+          "Weight",
+          "450 g"
+        ]
+      ]
+    },
+    {
+      "model": "RS-LiDAR-16",
+      "name": "RoboSense",
+      "slug": "RS-LiDAR-16",
+      "category": "Laser / Camera",
+      "brand": "RoboSense",
+      "description": "Real-time 3D LiDAR sensor.",
+      "url": "https://flywei.co.uk/accessories/RS-LiDAR-16/",
+      "specifications": [
+        [
+          "Laser channels (beams)",
+          "16"
+        ],
+        [
+          "Measurement principle",
+          "Time of Flight"
+        ],
+        [
+          "Measurement range",
+          "20 cm – 150 m (on 20% reflectivity target)"
+        ],
+        [
+          "Range accuracy",
+          "±2 cm (typical)"
+        ],
+        [
+          "Field of view (horizontal)",
+          "360°"
+        ],
+        [
+          "Field of view (vertical)",
+          "+15.0° to –15.0° (30° total)"
+        ],
+        [
+          "Angular resolution (horizontal)",
+          "0.09° (5 Hz) – 0.36° (20 Hz)"
+        ],
+        [
+          "Angular resolution (vertical)",
+          "2.0°"
+        ],
+        [
+          "Rotation rate",
+          "300 / 600 / 1200 rpm (5 / 10 / 20 Hz)"
+        ],
+        [
+          "Data rate",
+          "320,000 points / second"
+        ],
+        [
+          "Wavelength",
+          "905 nm"
+        ],
+        [
+          "Laser class",
+          "Class 1"
+        ],
+        [
+          "Beam divergence",
+          "horizontal 3.0 mrad; vertical 1.2 mrad"
+        ],
+        [
+          "Data interface",
+          "100 Mbps Ethernet, UDP (distance, azimuth, calibrated reflectivity, synchronised 1 µs timestamp)"
+        ],
+        [
+          "Operating voltage",
+          "9 – 32 V DC (12 V DC with interface box)"
+        ],
+        [
+          "Power consumption",
+          "9 W (typical)"
+        ],
+        [
+          "Protection level",
+          "IP67"
+        ],
+        [
+          "Operating temperature",
+          "–10 °C to +60 °C"
+        ],
+        [
+          "Dimensions",
+          "Φ109 mm × 82.7 mm (diameter × height)"
+        ],
+        [
+          "Weight",
+          "0.84 kg (without cable)"
+        ]
+      ]
+    },
+    {
+      "model": "LR-1BS2",
+      "name": "OLEI",
+      "slug": "LR-1BS2",
+      "category": "Laser / Camera",
+      "brand": "OLEI",
+      "description": "2D 270° obstacle-avoidance LiDAR sensor.",
+      "url": "https://flywei.co.uk/accessories/LR-1BS2/",
+      "specifications": [
+        [
+          "Type",
+          "2D 270° single-channel scanning LiDAR (obstacle avoidance)"
+        ],
+        [
+          "Laser channels",
+          "1"
+        ],
+        [
+          "Scanning angle",
+          "270°"
+        ],
+        [
+          "Angular resolution",
+          "0.225°"
+        ],
+        [
+          "Scanning frequency",
+          "10 … 25 Hz"
+        ],
+        [
+          "Measurement range",
+          "0.1–2 m @1.8%; 0.1–8 m @10%; 0.1–10 m @80%"
+        ],
+        [
+          "Distance resolution",
+          "1 mm"
+        ],
+        [
+          "Accuracy",
+          "absolute < ±50 mm; repeat < ±20 mm"
+        ],
+        [
+          "Response time",
+          "130 ms @10 Hz; 100 ms @15 Hz (max)"
+        ],
+        [
+          "Point cloud rate",
+          "≥ 120,000 pts/s"
+        ],
+        [
+          "Laser wavelength",
+          "905 nm"
+        ],
+        [
+          "Laser class",
+          "Class I (IEC 60825-1:2014)"
+        ],
+        [
+          "Interface",
+          "100 Mbps Ethernet"
+        ],
+        [
+          "Switching inputs / outputs",
+          "4 / 4"
+        ],
+        [
+          "Operating voltage",
+          "12 … 32 V DC"
+        ],
+        [
+          "Power consumption",
+          "5 W"
+        ],
+        [
+          "Degree of protection",
+          "IP66"
+        ],
+        [
+          "Operating temperature",
+          "–10 … +50 °C"
+        ],
+        [
+          "Storage temperature",
+          "–30 … +70 °C"
+        ],
+        [
+          "Dimensions",
+          "60 × 60 × 85 mm"
+        ],
+        [
+          "Weight",
+          "< 320 g"
+        ]
+      ]
+    },
+    {
+      "model": "SBP-48V23AHLS",
+      "name": "SEER Robotics Modular Battery",
+      "slug": "SBP-48V23AHLS",
+      "category": "Battery",
+      "brand": "SEER Robotics",
+      "description": "Automatic-paralleling, plug-and-play modular robot battery.",
+      "url": "https://flywei.co.uk/accessories/SBP-48V23AHLS/",
+      "specifications": [
+        [
+          "L x W x H",
+          "380 x 220 x 100 mm (without connector)"
+        ],
+        [
+          "Nominal voltage",
+          "51.2 V"
+        ],
+        [
+          "Nominal capacity",
+          "23 Ah"
+        ],
+        [
+          "Limited charge voltage",
+          "58.4 V"
+        ],
+        [
+          "Nominal Weight",
+          "13 kg"
+        ],
+        [
+          "Cell material",
+          "Lithium iron phosphate"
+        ],
+        [
+          "Cycle life",
+          "2000 times ≥80%"
+        ],
+        [
+          "Max. num of connected battery",
+          "5 pcs"
+        ],
+        [
+          "Protocol",
+          "CANOPEN"
+        ],
+        [
+          "Certifications",
+          "UL\\CE\\FCC\\EN13849"
+        ],
+        [
+          "Discharge temperature",
+          "-20°C to 60°C"
+        ],
+        [
+          "Charge temperature",
+          "0°C to 45°C"
+        ],
+        [
+          "Maximum charge current",
+          "23A"
+        ],
+        [
+          "Maximum discharge current",
+          "30 A < 5 s"
+        ],
+        [
+          "Shipment battery level",
+          "40% to 60%"
+        ]
+      ]
+    },
+    {
+      "model": "FD134S-CB-000",
+      "name": "Kinco",
+      "slug": "FD134S-CB-000",
+      "category": "Driver / Motor",
+      "brand": "Kinco",
+      "description": "DC servo driver, incremental encoder.",
+      "url": "https://flywei.co.uk/accessories/FD134S-CB-000/",
+      "specifications": [
+        [
+          "Type",
+          "Low-voltage DC servo drive, FD1x4S series (4th-generation)"
+        ],
+        [
+          "Supply / operating voltage (DC)",
+          "DC 24 – 70 V"
+        ],
+        [
+          "Rated / continuous output current",
+          "25 Arms with fan (max 20 Arms without external heatsink)"
+        ],
+        [
+          "Applicable motor power",
+          "up to 750 W"
+        ],
+        [
+          "Control modes",
+          "Position, Speed (velocity), Torque"
+        ],
+        [
+          "Communication / control interface (-CB)",
+          "RS232 + CANopen + Pulse"
+        ],
+        [
+          "Pulse input",
+          "3.3 – 24 V, max frequency 500 kHz"
+        ],
+        [
+          "Digital inputs",
+          "4 (IN1–IN4); high 12.5–30 V DC, low 0–5 V DC, input freq < 1 kHz"
+        ],
+        [
+          "Digital outputs",
+          "2 (OUT1, OUT2), max output current 100 mA"
+        ],
+        [
+          "Brake output",
+          "Drives brake directly; brake-port output current 0.8 A"
+        ],
+        [
+          "Encoder feedback (port “S”)",
+          "Three-row 15-pin (DB15); 16-bit single-turn magnetoelectric / 2500 PPR incremental / multi-turn absolute"
+        ],
+        [
+          "Over-voltage alarm threshold",
+          "DC 83 V ± 2 V"
+        ],
+        [
+          "Under-voltage alarm threshold",
+          "DC 18 V ± 2 V"
+        ],
+        [
+          "Protection (enclosure)",
+          "IP20"
+        ],
+        [
+          "Cooling",
+          "Natural air cooling"
+        ]
+      ]
+    },
+    {
+      "model": "FD124S-CB-005",
+      "name": "Kinco",
+      "slug": "FD124S-CB-005",
+      "category": "Driver / Motor",
+      "brand": "Kinco",
+      "description": "DC servo driver, absolute encoder.",
+      "url": "https://flywei.co.uk/accessories/FD124S-CB-005/",
+      "specifications": [
+        [
+          "Type",
+          "Low-voltage DC servo drive, FD1x4S series (4th-generation)"
+        ],
+        [
+          "Supply / operating voltage (DC)",
+          "DC 24 – 70 V"
+        ],
+        [
+          "Rated / continuous output current",
+          "12 A (15 Arms with fan)"
+        ],
+        [
+          "Peak output current",
+          "36 A"
+        ],
+        [
+          "Applicable motor power",
+          "200 – 400 W"
+        ],
+        [
+          "Control modes",
+          "Position, Speed (velocity), Torque"
+        ],
+        [
+          "Communication / control interface (-CB)",
+          "RS232 + CANopen + Pulse"
+        ],
+        [
+          "Pulse input",
+          "3.3 – 24 V, max frequency 500 kHz"
+        ],
+        [
+          "Digital inputs",
+          "4 (IN1–IN4); high 12.5–30 V DC, low 0–5 V DC, input freq < 1 kHz"
+        ],
+        [
+          "Digital outputs",
+          "2 (OUT1, OUT2), max output current 100 mA"
+        ],
+        [
+          "Brake output",
+          "Drives brake directly; brake-port output current 0.5 A"
+        ],
+        [
+          "Encoder feedback (port “S”)",
+          "Three-row 15-pin (DB15); 16-bit single-turn magnetoelectric / 2500 PPR incremental / multi-turn absolute"
+        ],
+        [
+          "Over-voltage alarm threshold",
+          "DC 83 V ± 2 V"
+        ],
+        [
+          "Under-voltage alarm threshold",
+          "DC 18 V ± 2 V"
+        ],
+        [
+          "Protection (enclosure)",
+          "IP20"
+        ],
+        [
+          "Software version code",
+          "005"
+        ]
+      ]
+    },
+    {
+      "model": "SMC80S-0075-30MAK-5DSU",
+      "name": "Kinco",
+      "slug": "SMC80S-0075-30MAK-5DSU",
+      "category": "Driver / Motor",
+      "brand": "Kinco",
+      "description": "SMC-series AC servo motor, incremental encoder.",
+      "url": "https://flywei.co.uk/accessories/SMC80S-0075-30MAK-5DSU/",
+      "specifications": [
+        [
+          "Type",
+          "Low-voltage brushless servo motor, SMC80S series, small inertia"
+        ],
+        [
+          "Rated power",
+          "750 W"
+        ],
+        [
+          "Rated voltage (DC link)",
+          "48 V DC"
+        ],
+        [
+          "Rated torque",
+          "2.39 N·m (338 oz-in)"
+        ],
+        [
+          "Maximum (peak) torque",
+          "7.16 N·m (1014 oz-in)"
+        ],
+        [
+          "Rated standstill torque",
+          "2.63 N·m (372 oz-in)"
+        ],
+        [
+          "Rated speed",
+          "3000 rpm"
+        ],
+        [
+          "Maximum speed",
+          "3690 rpm"
+        ],
+        [
+          "Rated current",
+          "19 A"
+        ],
+        [
+          "Maximum (peak) current",
+          "57 A"
+        ],
+        [
+          "Rated standstill current",
+          "20.9 A"
+        ],
+        [
+          "Torque constant Kt",
+          "18.7 oz-in/A"
+        ],
+        [
+          "Flange size",
+          "80 mm (80 × 80 mm)"
+        ],
+        [
+          "Number of pole pairs",
+          "3"
+        ],
+        [
+          "Encoder",
+          "16-bit single-turn magnetoelectric"
+        ],
+        [
+          "Insulation class",
+          "F"
+        ],
+        [
+          "Protection level",
+          "IP65 body, IP54 shaft seal"
+        ],
+        [
+          "Brake",
+          "No brake"
+        ],
+        [
+          "Shaft",
+          "Keyed shaft"
+        ],
+        [
+          "Weight",
+          "2.8 kg (6.17 lb)"
+        ],
+        [
+          "Motor length",
+          "128.5 ± 1.5 mm"
+        ],
+        [
+          "Max radial force",
+          "335 N"
+        ],
+        [
+          "Max axial force",
+          "167.5 N"
+        ],
+        [
+          "Operating temperature",
+          "–20 °C to 40 °C (non-freezing)"
+        ],
+        [
+          "Cooling",
+          "Totally enclosed, non-ventilated"
+        ]
+      ]
+    },
+    {
+      "model": "SMC60S-0040-30QAK-5BSU",
+      "name": "Kinco",
+      "slug": "SMC60S-0040-30QAK-5BSU",
+      "category": "Driver / Motor",
+      "brand": "Kinco",
+      "description": "SMC-series AC servo motor, absolute encoder.",
+      "url": "https://flywei.co.uk/accessories/SMC60S-0040-30QAK-5BSU/",
+      "specifications": [
+        [
+          "Type",
+          "Low-voltage brushless servo motor, SMC60S series, small inertia"
+        ],
+        [
+          "Rated power",
+          "400 W"
+        ],
+        [
+          "Rated voltage (DC link)",
+          "48 V DC"
+        ],
+        [
+          "Rated torque",
+          "1.27 N·m (180 oz-in)"
+        ],
+        [
+          "Maximum (peak) torque",
+          "3.81 N·m (540 oz-in)"
+        ],
+        [
+          "Rated standstill torque",
+          "1.40 N·m (198 oz-in)"
+        ],
+        [
+          "Rated speed",
+          "3000 rpm"
+        ],
+        [
+          "Maximum speed",
+          "3500 rpm"
+        ],
+        [
+          "Rated current",
+          "10.1 A"
+        ],
+        [
+          "Maximum (peak) current",
+          "30.3 A"
+        ],
+        [
+          "Rated standstill current",
+          "11.1 A"
+        ],
+        [
+          "Flange size",
+          "60 mm (60 × 60 mm)"
+        ],
+        [
+          "Number of pole pairs",
+          "3"
+        ],
+        [
+          "Insulation class",
+          "F"
+        ],
+        [
+          "Protection level",
+          "IP65 body, IP54 shaft seal"
+        ],
+        [
+          "Shaft",
+          "Keyed shaft"
+        ],
+        [
+          "Max radial force",
+          "180 N"
+        ],
+        [
+          "Max axial force",
+          "90 N"
+        ],
+        [
+          "Operating temperature",
+          "–20 °C to 40 °C (non-freezing)"
+        ],
+        [
+          "Cooling",
+          "Totally enclosed, non-ventilated"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-C24100D",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-C24100D",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Multi-functional automatic charging station — efficient and convenient.",
+      "url": "https://flywei.co.uk/accessories/SCS-C24100D/",
+      "specifications": [
+        [
+          "L x W x H",
+          "580 x 460 x 980 mm"
+        ],
+        [
+          "AC input voltage",
+          "110 V to 120 V / 220 V to 240 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "16 V to 32 V"
+        ],
+        [
+          "Maximum output voltage",
+          "32 V"
+        ],
+        [
+          "DC output current",
+          "50 / 100 A"
+        ],
+        [
+          "Maximum output current",
+          "50 / 100 A"
+        ],
+        [
+          "Maximum output power",
+          "1500 / 3000W"
+        ],
+        [
+          "Weight",
+          "50 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "REMA160"
+        ],
+        [
+          "Network",
+          "Wi-Fi (recommended), Wired, 5G"
+        ],
+        [
+          "Working temperature",
+          "0°C to 40°C"
+        ],
+        [
+          "Ambient humidity",
+          "5% to 90%"
+        ],
+        [
+          "Working altitude",
+          "≤2000 m"
+        ],
+        [
+          "Plug specification",
+          "GB 16A"
+        ],
+        [
+          "Contamination level",
+          "2"
+        ],
+        [
+          "Overvoltage level",
+          "Ⅱ"
+        ],
+        [
+          "Reference standard",
+          "EN 62477-1:2012+A11:2014+A1:2017+A12:2021"
+        ],
+        [
+          "Suitable product model",
+          "24 V, autonomous forklift"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-C4850D",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-C4850D",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Automatic charging station — one station, multiple uses.",
+      "url": "https://flywei.co.uk/accessories/SCS-C4850D/",
+      "specifications": [
+        [
+          "L x W x H",
+          "580 x 460 x 980 mm"
+        ],
+        [
+          "AC input voltage",
+          "110 V to 120 V / 220 V to 240 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "32 V to 60 V"
+        ],
+        [
+          "Maximum output voltage",
+          "60 V"
+        ],
+        [
+          "DC output current",
+          "30 / 60 A"
+        ],
+        [
+          "Maximum output current",
+          "30 / 60 A"
+        ],
+        [
+          "Maximum output power",
+          "1500 / 3000W"
+        ],
+        [
+          "Weight",
+          "50 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "REMA160"
+        ],
+        [
+          "Network",
+          "Wi-Fi (recommended), Wired, 5G"
+        ],
+        [
+          "Working temperature",
+          "0℃ to 40℃"
+        ],
+        [
+          "Ambient Humidity",
+          "5% to 90%"
+        ],
+        [
+          "Working altitude",
+          "≤2000 m"
+        ],
+        [
+          "Plug specification",
+          "GB 16A"
+        ],
+        [
+          "Contamination level",
+          "2"
+        ],
+        [
+          "Overvoltage level",
+          "Ⅱ"
+        ],
+        [
+          "Reference standard",
+          "EN 62477-1:2012+A11:2014+A1:2017+A12:2021"
+        ],
+        [
+          "Suitable product model",
+          "48 V, autonomous forklift"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-C48100D",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-C48100D",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "High-output automatic charging station — fast and convenient.",
+      "url": "https://flywei.co.uk/accessories/SCS-C48100D/",
+      "specifications": [
+        [
+          "L x W x H",
+          "580 x 460 x 980 mm"
+        ],
+        [
+          "AC input voltage",
+          "380±10% V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "32 V to 60 V"
+        ],
+        [
+          "Maximum output voltage",
+          "60 V"
+        ],
+        [
+          "DC output current",
+          "100 A"
+        ],
+        [
+          "Maximum output current",
+          "100 A"
+        ],
+        [
+          "Maximum output power",
+          "6000 W"
+        ],
+        [
+          "Weight",
+          "50 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "REMA160"
+        ],
+        [
+          "Network",
+          "Wi-Fi (recommended), Wired, 5G"
+        ],
+        [
+          "Working temperature",
+          "0℃ to 40℃"
+        ],
+        [
+          "Ambient Humidity",
+          "5% to 90%"
+        ],
+        [
+          "Working altitude",
+          "≤2000 m"
+        ],
+        [
+          "Plug specification",
+          "Industrial 32A"
+        ],
+        [
+          "Contamination level",
+          "2"
+        ],
+        [
+          "Overvoltage level",
+          "Ⅱ"
+        ],
+        [
+          "Reference standard",
+          "EN 62477-1:2012+A11:2014+A1:2017+A12:2021"
+        ],
+        [
+          "Suitable product model",
+          "48 V, autonomous forklift"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-C4860",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-C4860",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Multi-purpose automatic charging station — adaptable and efficient.",
+      "url": "https://flywei.co.uk/accessories/SCS-C4860/",
+      "specifications": [
+        [
+          "L x W x H",
+          "452 x 485 x 385 mm"
+        ],
+        [
+          "AC input voltage",
+          "110 V to 120 V / 220 V to 240 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "32 V to 60 V"
+        ],
+        [
+          "Maximum output voltage",
+          "60 V"
+        ],
+        [
+          "DC output current",
+          "30 / 60 A"
+        ],
+        [
+          "Maximum output current",
+          "30 / 60 A"
+        ],
+        [
+          "Maximum output power",
+          "1500 / 3000 W"
+        ],
+        [
+          "Weight",
+          "16 kg"
+        ],
+        [
+          "Network",
+          "Wi-Fi (recommended), Wired, 5G"
+        ],
+        [
+          "Working temperature",
+          "0℃ to 40℃"
+        ],
+        [
+          "Ambient Humidity",
+          "5% to 90%"
+        ],
+        [
+          "Working altitude",
+          "≤2000 m"
+        ],
+        [
+          "Plug specification",
+          "GB 16A / optional"
+        ],
+        [
+          "Contamination level",
+          "2"
+        ],
+        [
+          "Overvoltage level",
+          "Ⅱ"
+        ],
+        [
+          "Reference standard",
+          "EN 62477-1"
+        ],
+        [
+          "Suitable product model",
+          "48 V Small AMR series"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-N4815FV1-JP10",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-N4815FV1-JP10",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Automatic charging station for autonomous robots.",
+      "url": "https://flywei.co.uk/accessories/SCS-N4815FV1-JP10/",
+      "specifications": [
+        [
+          "L x W x H",
+          "520 x 350 x 298.5 mm"
+        ],
+        [
+          "AC input voltage",
+          "110 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "48 V"
+        ],
+        [
+          "Maximum output voltage",
+          "54.5±0.2 V"
+        ],
+        [
+          "DC output current",
+          "15 A"
+        ],
+        [
+          "Maximum output current",
+          "15±5% A"
+        ],
+        [
+          "Maximum output power",
+          "900 W"
+        ],
+        [
+          "Weight",
+          "20 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "LP24-4P (equipped with adapter)"
+        ],
+        [
+          "Ambient Humidity",
+          "5% to 90%"
+        ],
+        [
+          "Working altitude",
+          "≤2000 m"
+        ],
+        [
+          "Plug specification",
+          "JP 10A"
+        ],
+        [
+          "Suitable product model",
+          "AMB-800K exclusive (15 A)"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-2002",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-2002",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Automatic charging station for autonomous robots.",
+      "url": "https://flywei.co.uk/accessories/SCS-2002/",
+      "specifications": [
+        [
+          "L x W x H",
+          "466 x 417 x 299 mm"
+        ],
+        [
+          "AC input voltage",
+          "220 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "48 V"
+        ],
+        [
+          "Maximum output voltage",
+          "54.75±0.2 V"
+        ],
+        [
+          "DC output current",
+          "20 A"
+        ],
+        [
+          "Maximum output current",
+          "20±5% A"
+        ],
+        [
+          "Maximum output power",
+          "1200 W"
+        ],
+        [
+          "Weight",
+          "19 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "LP24-4P"
+        ],
+        [
+          "Plug specification",
+          "GB 10A"
+        ],
+        [
+          "Suitable product model",
+          "New AMB (lithium iron phosphate battery)"
+        ]
+      ]
+    },
+    {
+      "model": "SCS-2502",
+      "name": "Robotic Automatic Charging Station",
+      "slug": "SCS-2502",
+      "category": "Charging Station",
+      "brand": "SEER Robotics",
+      "description": "Automatic charging station for autonomous robots.",
+      "url": "https://flywei.co.uk/accessories/SCS-2502/",
+      "specifications": [
+        [
+          "L x W x H",
+          "480 x 368.5 x 298.5 mm"
+        ],
+        [
+          "AC input voltage",
+          "220 V"
+        ],
+        [
+          "Input frequency",
+          "50 / 60 Hz"
+        ],
+        [
+          "DC output voltage",
+          "48 V"
+        ],
+        [
+          "Maximum output voltage",
+          "54.6±0.2 V"
+        ],
+        [
+          "DC output current",
+          "25 A"
+        ],
+        [
+          "Maximum output current",
+          "25±5% A"
+        ],
+        [
+          "Maximum output power",
+          "1500 W"
+        ],
+        [
+          "Weight",
+          "20 kg"
+        ],
+        [
+          "Connector for manual charging",
+          "LP24-4P"
+        ],
+        [
+          "Plug specification",
+          "GB 10A"
+        ],
+        [
+          "Suitable product model",
+          "SJV series (new, 25 A)"
+        ]
+      ]
+    },
+    {
+      "model": "SFL-Handle-ZY",
+      "name": "SEER (Safety) Forklift Handle",
+      "slug": "SFL-Handle-ZY",
+      "category": "Forklift Manual Control",
+      "brand": "SEER Robotics",
+      "description": "All-purpose handheld manual control device — compatible with multiple forklift types.",
+      "url": "https://flywei.co.uk/accessories/SFL-Handle-ZY/",
+      "specifications": [
+        [
+          "L x W x H",
+          "204 x 104 x 85 mm(8.03 x 4.09 x 3.35 in)"
+        ],
+        [
+          "Weight",
+          "1 kg(2.20 lb)"
+        ],
+        [
+          "Rated voltage",
+          "12-60 V"
+        ],
+        [
+          "Rated current",
+          "500 mA"
+        ],
+        [
+          "Emergency Stop",
+          "Dual-channel Emergency Stop"
+        ],
+        [
+          "Ingress Protection (IP) Rating",
+          "IP65"
+        ],
+        [
+          "Control Logic",
+          "I/O Signal"
+        ],
+        [
+          "Enable / Safety Enable",
+          "3-position Safety Enable Switch"
+        ],
+        [
+          "Ambient Humidity",
+          "5%~95%"
+        ],
+        [
+          "Operating Temperature",
+          "-5℃ to 45℃(23°F to 113°F)"
+        ],
+        [
+          "Aviation Connector",
+          "Cnlinko 24PIN"
+        ],
+        [
+          "Operating Altitude",
+          "≤1200 m(≤3937 ft)"
+        ],
+        [
+          "Switch Type",
+          "Self-resetting Switch + Potentiometer"
+        ],
+        [
+          "Wiring Harness",
+          "2.5 m Spiral Cable(8.20 ft Spiral Cable)"
+        ],
+        [
+          "Control Functions",
+          "Forward / Reverse+Left / Right Steering+Lift / Lower+Tilt Forward / Tilt Backward+Reach Forward / Reach Backward+Fork Spacing Adjustment+Steering Analog Signal"
+        ]
+      ]
+    }
+  ]
+}
